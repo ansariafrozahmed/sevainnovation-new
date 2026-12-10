@@ -1,0 +1,228 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 57,
+   "scrollHeight": 13599,
+   "screens": 15.11,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "home",
+     "cls": "hero",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "overview",
+     "cls": "overview-section",
+     "top": 900,
+     "h": 918,
+     "hScreens": 1.02,
+     "offGrid": 18,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      },
+      {
+       "file": "desktop-sec-02-b.jpg",
+       "scrollY": 918
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "fest",
+     "cls": "sec sec--black fest",
+     "top": 1818,
+     "h": 914,
+     "hScreens": 1.02,
+     "offGrid": 14,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1818
+      },
+      {
+       "file": "desktop-sec-03-b.jpg",
+       "scrollY": 1832
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "about",
+     "cls": "sec about",
+     "top": 2732,
+     "h": 1810,
+     "hScreens": 2.01,
+     "offGrid": 10,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2732
+      },
+      {
+       "file": "desktop-sec-04-b.jpg",
+       "scrollY": 3632
+      },
+      {
+       "file": "desktop-sec-04-c.jpg",
+       "scrollY": 3642
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "experience",
+     "cls": "sec sec--alt xp is-live",
+     "top": 4541,
+     "h": 3600,
+     "hScreens": 4,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 4541
+      },
+      {
+       "file": "desktop-sec-05-b.jpg",
+       "scrollY": 5441
+      },
+      {
+       "file": "desktop-sec-05-c.jpg",
+       "scrollY": 6341
+      },
+      {
+       "file": "desktop-sec-05-d.jpg",
+       "scrollY": 7241
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "participants",
+     "cls": "sec people",
+     "top": 8141,
+     "h": 915,
+     "hScreens": 1.02,
+     "offGrid": 15,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 8141
+      },
+      {
+       "file": "desktop-sec-06-b.jpg",
+       "scrollY": 8156
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "sectors",
+     "cls": "sec sec--alt sectors",
+     "top": 9057,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 9057
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "awards",
+     "cls": "sec sec--black awards",
+     "top": 9957,
+     "h": 942,
+     "hScreens": 1.05,
+     "offGrid": 42,
+     "tiles": [
+      {
+       "file": "desktop-sec-08-a.jpg",
+       "scrollY": 9957
+      },
+      {
+       "file": "desktop-sec-08-b.jpg",
+       "scrollY": 9999
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "section",
+     "id": "innovator",
+     "cls": "sec sec--alt innovator",
+     "top": 10899,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-09-a.jpg",
+       "scrollY": 10899
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "tag": "section",
+     "id": "faq",
+     "cls": "sec faq",
+     "top": 11799,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-10-a.jpg",
+       "scrollY": 11799
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "tag": "footer",
+     "id": "contact",
+     "cls": "closing",
+     "top": 12699,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-11-a.jpg",
+       "scrollY": 12699
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-10T11:41:11.342Z"
+}
